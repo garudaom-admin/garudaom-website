@@ -37,3 +37,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local build / typecheck output (do not commit)
+build_*.txt
+build_*.log
+*_build_output*.txt
+tsc_output.txt
+
+# Windows "Mark of the Web" sidecar files (should never be committed)
+**/*:Zone.Identifier
